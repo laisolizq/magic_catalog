@@ -1,9 +1,9 @@
 {
   "artifactVersion": "3",
   "schemaVersion": 10,
-  "generatedAt": "2026-12-06T17:06:08.958398+00:00",
-  "sourceUpdatedAt": "2026-12-06T10:06:28.074+00:00",
-  "rulingsSourceUpdatedAt": "2026-12-06T10:00:32.711+00:00",
+  "generatedAt": "2026-12-06T23:20:14.568611+00:00",
+  "sourceUpdatedAt": "2026-12-06T22:06:25.597+00:00",
+  "rulingsSourceUpdatedAt": "2026-12-06T22:00:33.124+00:00",
   "cardCount": 107510,
   "rulingsCount": 77490,
   "sets": null,
@@ -13,8 +13,8 @@
       "assetName": "catalog.sqlite.gz",
       "cardCount": 107510,
       "rulingsCount": 77490,
-      "checksum": "94aa76dcafac0402a5a7dd7db35f8aa246c7f902e93d58430fd5b54b7c0c5b49",
-      "compressedBytes": 51002078,
+      "checksum": "277c47ee1af838ff38e7de989e01256d7fff5f386c81532de80e53ce6e2947d7",
+      "compressedBytes": 51002080,
       "uncompressedBytes": 200732672
     },
     "recent": {
@@ -34,14 +34,14 @@
     "formatVersion": 1,
     "historyDays": 14,
     "migrationCount": 34,
-    "latestBaseChecksum": "b10e9ac91279aea66bc50b0ed722db26984d7feac004fbf7f8f32681b560730c",
-    "targetChecksum": "94aa76dcafac0402a5a7dd7db35f8aa246c7f902e93d58430fd5b54b7c0c5b49",
-    "checksum": "53f3b05ff88060514d1ff165df5bc6288d2871a31c284b2b1f48f8be49df8be1",
-    "compressedBytes": 404691,
-    "uncompressedBytes": 2335438
+    "latestBaseChecksum": "94aa76dcafac0402a5a7dd7db35f8aa246c7f902e93d58430fd5b54b7c0c5b49",
+    "targetChecksum": "277c47ee1af838ff38e7de989e01256d7fff5f386c81532de80e53ce6e2947d7",
+    "checksum": "529e46752d90c67fa7bfdcf0c1eb81bc3e47de6ccc1304c0d9b4183f85ded353",
+    "compressedBytes": 405009,
+    "uncompressedBytes": 2336326
   },
   "databaseAssetName": "catalog.sqlite.gz",
-  "databaseChecksum": "94aa76dcafac0402a5a7dd7db35f8aa246c7f902e93d58430fd5b54b7c0c5b49",
-  "databaseCompressedBytes": 51002078,
+  "databaseChecksum": "277c47ee1af838ff38e7de989e01256d7fff5f386c81532de80e53ce6e2947d7",
+  "databaseCompressedBytes": 51002080,
   "databaseUncompressedBytes": 200732672
 }
