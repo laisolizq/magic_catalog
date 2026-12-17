@@ -1,7 +1,7 @@
 {
   "artifactVersion": "3",
   "schemaVersion": 10,
-  "generatedAt": "2026-12-17T16:32:00.298045+00:00",
+  "generatedAt": "2026-12-17T21:11:46.012799+00:00",
   "sourceUpdatedAt": "2026-12-17T10:06:18.319+00:00",
   "rulingsSourceUpdatedAt": "2026-12-17T10:00:32.342+00:00",
   "cardCount": 107531,
@@ -33,12 +33,12 @@
     "format": "sqlite-sql-json-gzip",
     "formatVersion": 1,
     "historyDays": 14,
-    "migrationCount": 29,
-    "latestBaseChecksum": "3e6c8f48077122895ac9fd7a4b926f0d405cd6f0cdcf7773bf94765f20c0ccbe",
+    "migrationCount": 30,
+    "latestBaseChecksum": "8862f1f0f00e9153d43a77247ac78de52364543543ca0a2a2e8970681600fc8b",
     "targetChecksum": "8862f1f0f00e9153d43a77247ac78de52364543543ca0a2a2e8970681600fc8b",
-    "checksum": "f548904a0c944306328db70611c8a3c309277a92a844ea557335f9f91c87fb45",
-    "compressedBytes": 432568,
-    "uncompressedBytes": 2527978
+    "checksum": "9899c137385c372b74a810b191d8be4e94973e23e0822564250780b0844d5dfa",
+    "compressedBytes": 432698,
+    "uncompressedBytes": 2528237
   },
   "databaseAssetName": "catalog.sqlite.gz",
   "databaseChecksum": "8862f1f0f00e9153d43a77247ac78de52364543543ca0a2a2e8970681600fc8b",
