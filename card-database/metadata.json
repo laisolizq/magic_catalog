@@ -1,28 +1,28 @@
 {
   "artifactVersion": "3",
   "schemaVersion": 10,
-  "generatedAt": "2026-12-21T07:18:16.843399+00:00",
-  "sourceUpdatedAt": "2026-12-20T22:06:37.182+00:00",
-  "rulingsSourceUpdatedAt": "2026-12-20T22:00:33.477+00:00",
-  "cardCount": 107537,
+  "generatedAt": "2026-12-21T17:53:58.324348+00:00",
+  "sourceUpdatedAt": "2026-12-21T10:06:34.592+00:00",
+  "rulingsSourceUpdatedAt": "2026-12-21T10:00:32.588+00:00",
+  "cardCount": 107538,
   "rulingsCount": 77490,
   "sets": null,
   "dbFormat": "sqlite",
   "databases": {
     "full": {
       "assetName": "catalog.sqlite.gz",
-      "cardCount": 107537,
+      "cardCount": 107538,
       "rulingsCount": 77490,
-      "checksum": "1c8461beb7ca0e7c638c0b944410fd2a75ba816b99ac527c7686053228440cb4",
-      "compressedBytes": 52003712,
-      "uncompressedBytes": 201068544
+      "checksum": "7d1c49f2cea59e2fbca54e7b929511a6bf9fefbf81db05765c325fa76de8a069",
+      "compressedBytes": 52004625,
+      "uncompressedBytes": 201072640
     },
     "recent": {
       "assetName": "catalog-recent.sqlite.gz",
-      "cardCount": 3133,
-      "rulingsCount": 5750,
-      "checksum": "4521519455bf855a418ada3ba2c9880012f246a194dc3c21ae47c10dc738e8ab",
-      "compressedBytes": 1932267,
+      "cardCount": 3134,
+      "rulingsCount": 5751,
+      "checksum": "98dc4767b269574ca4f77a074356678f4935efb18b02879a4ce14a78c6e4960c",
+      "compressedBytes": 1932895,
       "uncompressedBytes": 7401472,
       "description": "Cards added in the last 3 months",
       "cutoffDate": "2026-09-22"
@@ -35,13 +35,13 @@
     "historyDays": 14,
     "migrationCount": 38,
     "latestBaseChecksum": "1c8461beb7ca0e7c638c0b944410fd2a75ba816b99ac527c7686053228440cb4",
-    "targetChecksum": "1c8461beb7ca0e7c638c0b944410fd2a75ba816b99ac527c7686053228440cb4",
-    "checksum": "f1cd1effe31e884da771e0665881da522bcf40c6f27a80307989007dc5b1da0e",
-    "compressedBytes": 382896,
-    "uncompressedBytes": 2217317
+    "targetChecksum": "7d1c49f2cea59e2fbca54e7b929511a6bf9fefbf81db05765c325fa76de8a069",
+    "checksum": "a186b3506a6002890f01b47726ae4cf8a4e37df109ce435adc198aa129bfcf96",
+    "compressedBytes": 424733,
+    "uncompressedBytes": 2453437
   },
   "databaseAssetName": "catalog.sqlite.gz",
-  "databaseChecksum": "1c8461beb7ca0e7c638c0b944410fd2a75ba816b99ac527c7686053228440cb4",
-  "databaseCompressedBytes": 52003712,
-  "databaseUncompressedBytes": 201068544
+  "databaseChecksum": "7d1c49f2cea59e2fbca54e7b929511a6bf9fefbf81db05765c325fa76de8a069",
+  "databaseCompressedBytes": 52004625,
+  "databaseUncompressedBytes": 201072640
 }
