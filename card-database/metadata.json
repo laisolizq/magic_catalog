@@ -1,7 +1,7 @@
 {
   "artifactVersion": "3",
   "schemaVersion": 10,
-  "generatedAt": "2026-12-24T22:51:27.906898+00:00",
+  "generatedAt": "2026-12-25T03:04:21.900884+00:00",
   "sourceUpdatedAt": "2026-12-24T22:06:39.049+00:00",
   "rulingsSourceUpdatedAt": "2026-12-24T22:00:33.106+00:00",
   "cardCount": 107541,
@@ -25,7 +25,7 @@
       "compressedBytes": 1932503,
       "uncompressedBytes": 7389184,
       "description": "Cards added in the last 3 months",
-      "cutoffDate": "2026-09-25"
+      "cutoffDate": "2026-09-26"
     }
   },
   "updates": {
@@ -33,12 +33,12 @@
     "format": "sqlite-sql-json-gzip",
     "formatVersion": 1,
     "historyDays": 14,
-    "migrationCount": 44,
+    "migrationCount": 45,
     "latestBaseChecksum": "b418c904a3a8b6ab672d3f92604809b4ec9e562e15ff2221b057e2a8cd007761",
     "targetChecksum": "b418c904a3a8b6ab672d3f92604809b4ec9e562e15ff2221b057e2a8cd007761",
-    "checksum": "1a400287d6728ea0ccc814e29fc22ce736395a0e70151dfe82ac16c6efc300e8",
-    "compressedBytes": 436000,
-    "uncompressedBytes": 2540662
+    "checksum": "814a53f1be883bc5bf5b33651194b38491b76dfde87ccf7446675abf7c461ef0",
+    "compressedBytes": 436015,
+    "uncompressedBytes": 2540921
   },
   "databaseAssetName": "catalog.sqlite.gz",
   "databaseChecksum": "b418c904a3a8b6ab672d3f92604809b4ec9e562e15ff2221b057e2a8cd007761",
