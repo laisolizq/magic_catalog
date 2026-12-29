@@ -1,9 +1,9 @@
 {
   "artifactVersion": "3",
   "schemaVersion": 10,
-  "generatedAt": "2026-12-28T17:45:57.332854+00:00",
-  "sourceUpdatedAt": "2026-12-28T10:06:19.685+00:00",
-  "rulingsSourceUpdatedAt": "2026-12-28T10:00:34.264+00:00",
+  "generatedAt": "2026-12-29T01:52:17.758111+00:00",
+  "sourceUpdatedAt": "2026-12-28T22:06:42.962+00:00",
+  "rulingsSourceUpdatedAt": "2026-12-28T22:00:32.532+00:00",
   "cardCount": 107545,
   "rulingsCount": 77490,
   "sets": null,
@@ -13,8 +13,8 @@
       "assetName": "catalog.sqlite.gz",
       "cardCount": 107545,
       "rulingsCount": 77490,
-      "checksum": "3c2db25eb40e75f47a126d52c8aacb0037f8e433b2106efab5f1cf2938018c66",
-      "compressedBytes": 51990362,
+      "checksum": "b3c7f823aa95f001bd5e1e9d9b19b0fd218ae957ae18e645b29b5a0026cfc3f2",
+      "compressedBytes": 51990323,
       "uncompressedBytes": 201068544
     },
     "recent": {
@@ -25,7 +25,7 @@
       "compressedBytes": 1879280,
       "uncompressedBytes": 7196672,
       "description": "Cards added in the last 3 months",
-      "cutoffDate": "2026-09-29"
+      "cutoffDate": "2026-09-30"
     }
   },
   "updates": {
@@ -33,15 +33,15 @@
     "format": "sqlite-sql-json-gzip",
     "formatVersion": 1,
     "historyDays": 14,
-    "migrationCount": 53,
-    "latestBaseChecksum": "a8e60d1a972079af18c9f7ffd634283e3714c0e342eadbbac6913a054ea0dae3",
-    "targetChecksum": "3c2db25eb40e75f47a126d52c8aacb0037f8e433b2106efab5f1cf2938018c66",
-    "checksum": "b1a6e635a9d02fe55b4025fb762e2938e5770891485e8dedaf3f8c7a5f080dfd",
-    "compressedBytes": 409037,
-    "uncompressedBytes": 2411746
+    "migrationCount": 54,
+    "latestBaseChecksum": "3c2db25eb40e75f47a126d52c8aacb0037f8e433b2106efab5f1cf2938018c66",
+    "targetChecksum": "b3c7f823aa95f001bd5e1e9d9b19b0fd218ae957ae18e645b29b5a0026cfc3f2",
+    "checksum": "900391a0c8a94d2d7b3f9dd037ce8d842fe9a78afd8240b442a745a1659b425d",
+    "compressedBytes": 410159,
+    "uncompressedBytes": 2421273
   },
   "databaseAssetName": "catalog.sqlite.gz",
-  "databaseChecksum": "3c2db25eb40e75f47a126d52c8aacb0037f8e433b2106efab5f1cf2938018c66",
-  "databaseCompressedBytes": 51990362,
+  "databaseChecksum": "b3c7f823aa95f001bd5e1e9d9b19b0fd218ae957ae18e645b29b5a0026cfc3f2",
+  "databaseCompressedBytes": 51990323,
   "databaseUncompressedBytes": 201068544
 }
